@@ -1,26 +1,78 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-background-soft: var(--background-soft);
+  --color-foreground-muted: var(--foreground-muted);
+  
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-heading);
+  
+  /* Squircles / Notablemente redondeadas */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+  --radius-full: 9999px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+:root {
+  --background: #ffffff;
+  --background-soft: #f8fafc; /* Slate 50 for depth */
+  --foreground: #0f172a; /* Slate 900 for high contrast */
+  --foreground-muted: #475569; /* Slate 600 */
+  
+  /* Paleta requerida revisada */
+  --primary: #1d14b3; /* Vibrant Royal Blue (Client revision) */
+  --secondary: #a855f7; /* Morado suave / Lila */
+  --accent: #f97316; /* Naranja vibrante */
+  
+  /* Radios personalizados para 'squircles' */
+  --radius: 1rem;
+}
+
+[data-theme="specialist"] {
+  /* Specialist Theme (B2B) - Morado Suave predominante */
+  --primary: #581c87; /* Purple oscuro */
+  --secondary: #1e1b4b; /* Indigo oscuro profundo */
+  --accent: #fbbf24; /* Amber vibrante */
+  --background-soft: #faf5ff; /* Purple 50 */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #020617; /* Slate 950 */
+    --background-soft: #0f172a; /* Slate 900 */
+    --foreground: #f8fafc;
+    --foreground-muted: #94a3b8;
+    
+    --primary: #c7d2fe; /* Indigo más claro para dark mode */
+    --secondary: #c084fc;
+    --accent: #fb923c;
+  }
+  
+  [data-theme="specialist"] {
+    --background-soft: #2e1065; /* Purple 900 */
+    --primary: #d8b4fe; /* Purple más claro */
+    --secondary: #a5b4fc;
+    --accent: #fcd34d;
   }
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utilidades para fondos degradados suaves */
+@utility bg-gradient-brand {
+  background: linear-gradient(135deg, var(--secondary), var(--accent));
+}
+
+@utility bg-gradient-brand-subtle {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--secondary) 10%, transparent), color-mix(in srgb, var(--accent) 10%, transparent));
 }
