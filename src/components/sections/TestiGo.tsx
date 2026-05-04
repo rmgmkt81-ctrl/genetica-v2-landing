@@ -99,7 +99,7 @@ export default function TestiGo() {
              Comprar con Tarjeta
            </Button>
            <Button variant="outline" size="lg" asChild className="rounded-full px-10 py-6 text-lg tracking-wide border-secondary/30 text-secondary hover:bg-secondary/10 bg-white/50 backdrop-blur-md shadow-sm w-full sm:w-auto">
-             <Link href="https://wa.me/+523312345678?text=Hola,%20quiero%20comprar%20un%20kit%20Testi-Go%20y%20pagar%20por%20transferencia." target="_blank" rel="noopener noreferrer">
+             <Link href="https://wa.me/+523322576045?text=Hola,%20quiero%20comprar%20un%20kit%20Testi-Go%20y%20pagar%20por%20transferencia." target="_blank" rel="noopener noreferrer">
               Comprar por WhatsApp
              </Link>
            </Button>

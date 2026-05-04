@@ -5,19 +5,24 @@ import Image from "next/image";
 
 const team = [
   {
-    name: "Dra. Sarah Jenkins",
-    role: "Especialista en Genética Médica",
-    image: "/images/doc_sarah.png",
-  },
-  {
-    name: "Dr. Carlos Arévalo",
-    role: "Director de Laboratorio Molecular",
+    name: "Dr. Rafael Aguirre Guillén, MSc.",
+    role: "Medico Genetista / Director General",
     image: "/images/doc_carlos.png",
   },
   {
-    name: "Dra. Elena Ruiz",
-    role: "Asesora Genética Clínica",
-    image: "/images/doc_elena.png",
+    name: "Dr. en C. Cesar Monterrubio Ledezma",
+    role: "Doctorado en Genética Humana",
+    image: "/images/doc_carlos.png",
+  },
+  {
+    name: "Dr. Israel Sánchez Gómez",
+    role: "Doctor en Biotecnología Médica y Farmacéutica",
+    image: "/images/doc_carlos.png",
+  },
+  {
+    name: "Dr. en C. Ulises Rodriguez Machuca",
+    role: "Doctorado en Genética Humana",
+    image: "/images/doc_carlos.png",
   },
 ];
 
@@ -47,7 +52,7 @@ export default function TeamGrid() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {team.map((member, index) => (
             <motion.div
               key={index}

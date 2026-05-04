@@ -14,7 +14,7 @@ export default function FooterForm() {
   const [success, setSuccess] = useState(false);
 
   // Default WhatsApp generic number since no destination was provided yet
-  const WA_NUMBER = "+523312345678";
+  const WA_NUMBER = "+523322576045";
   const waLinkConsult = `https://wa.me/${WA_NUMBER}?text=Hola,%20quisiera%20consultar%20precios%20de%20sus%20servicios%20como%20${flavor === 'patient' ? 'paciente' : 'clínica/especialista'}`;
 
   const validateEmail = (email: string) => {
@@ -112,7 +112,7 @@ export default function FooterForm() {
           
           <div className="space-y-4 text-sm text-blue-200 mt-4">
             <p>📍 Providencia, Guadalajara, Jalisco.</p>
-            <p>📞 +52 (33) 1234 5678</p>
+            <p>📞 +52 (33) 2257 6045</p>
             <p>✉️ contacto@geneticaprovidencia.com</p>
           </div>
         </div>
@@ -173,7 +173,7 @@ export default function FooterForm() {
                   type="tel" 
                   id="phone"
                   className="w-full bg-background-soft border border-background-soft focus:border-secondary rounded-2xl px-4 py-3 outline-none transition-colors"
-                  placeholder="(33) 1234 5678"
+                  placeholder="(33) 2257 6045"
                   value={formData.phone}
                   onChange={(e) => setFormData({...formData, phone: e.target.value})}
                 />

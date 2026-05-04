@@ -54,7 +54,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <Button asChild className="hidden sm:inline-flex bg-accent hover:bg-accent/90 shadow-xl shadow-accent/20 border-none rounded-full px-6">
-                <Link href="https://wa.me/+523312345678?text=Hola,%20quisiera%20consultar%20precios%20de%20sus%20servicios" target="_blank" rel="noopener noreferrer">
+                <Link href="https://wa.me/+523322576045?text=Hola,%20quisiera%20consultar%20precios%20de%20sus%20servicios" target="_blank" rel="noopener noreferrer">
                   Consultar Precios
                 </Link>
               </Button>
@@ -96,7 +96,7 @@ export default function Navbar() {
                 ))}
                 
                 <Button asChild className="w-full bg-accent hover:bg-accent/90 shadow-xl shadow-accent/20 border-none rounded-2xl py-6 text-lg mt-4 h-14">
-                  <Link href="https://wa.me/+523312345678?text=Hola,%20quisiera%20consultar%20precios%20de%20sus%20servicios" target="_blank" rel="noopener noreferrer">
+                  <Link href="https://wa.me/+523322576045?text=Hola,%20quisiera%20consultar%20precios%20de%20sus%20servicios" target="_blank" rel="noopener noreferrer">
                     Consultar Precios
                   </Link>
                 </Button>
