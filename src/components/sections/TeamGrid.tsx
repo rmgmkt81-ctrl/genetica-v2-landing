@@ -7,22 +7,17 @@ const team = [
   {
     name: "Dr. Rafael Aguirre Guillén, MSc.",
     role: "Medico Genetista / Director General",
-    image: "/images/doc_carlos.png",
+    image: "/images/Dr.Rafael Guillen.jpeg",
   },
   {
     name: "Dr. en C. Cesar Monterrubio Ledezma",
     role: "Doctorado en Genética Humana",
-    image: "/images/doc_carlos.png",
-  },
-  {
-    name: "Dr. Israel Sánchez Gómez",
-    role: "Doctor en Biotecnología Médica y Farmacéutica",
-    image: "/images/doc_carlos.png",
+    image: "/images/Dr Cesar Monterrubio.jpeg",
   },
   {
     name: "Dr. en C. Ulises Rodriguez Machuca",
     role: "Doctorado en Genética Humana",
-    image: "/images/doc_carlos.png",
+    image: "/images/Dr. Ulises.jpeg",
   },
 ];
 
@@ -52,7 +47,7 @@ export default function TeamGrid() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {team.map((member, index) => (
             <motion.div
               key={index}

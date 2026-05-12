@@ -110,10 +110,23 @@ export default function FooterForm() {
             </motion.div>
           </AnimatePresence>
           
-          <div className="space-y-4 text-sm text-blue-200 mt-4">
-            <p>📍 Providencia, Guadalajara, Jalisco.</p>
+          <div className="space-y-4 text-sm text-blue-200 mt-4 mb-8">
+            <p>📍 Av Montevideo 2832, Providencia 3a. Secc, 44630 Guadalajara, Jal.</p>
             <p>📞 +52 (33) 2257 6045</p>
             <p>✉️ contacto@geneticaprovidencia.com</p>
+          </div>
+
+          <div className="w-full h-48 md:h-64 rounded-2xl overflow-hidden shadow-lg border border-white/10 relative z-10 mt-6">
+            <iframe 
+              src="https://www.google.com/maps?q=Av+Montevideo+2832,+Providencia+3a.+Secc,+44630+Guadalajara,+Jal.&output=embed"
+              width="100%" 
+              height="100%" 
+              style={{ border: 0 }} 
+              allowFullScreen={false} 
+              loading="lazy" 
+              referrerPolicy="no-referrer-when-downgrade"
+              className="absolute inset-0 grayscale contrast-125 opacity-90 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
+            />
           </div>
         </div>
 
