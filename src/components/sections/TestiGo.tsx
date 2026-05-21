@@ -93,12 +93,14 @@ export default function TestiGo() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.7 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4"
+            className="flex items-center justify-center"
         >
+           {/* 
            <Button size="lg" onClick={() => setIsCheckoutOpen(true)} className="bg-secondary text-white hover:bg-secondary/90 shadow-xl shadow-secondary/30 rounded-full px-10 py-6 text-lg tracking-wide border border-white/20 w-full sm:w-auto">
              Comprar con Tarjeta
            </Button>
-           <Button variant="outline" size="lg" asChild className="rounded-full px-10 py-6 text-lg tracking-wide border-secondary/30 text-secondary hover:bg-secondary/10 bg-white/50 backdrop-blur-md shadow-sm w-full sm:w-auto">
+           */}
+           <Button size="lg" asChild className="bg-secondary text-white hover:bg-secondary/90 shadow-xl shadow-secondary/30 rounded-full px-12 py-6 text-lg tracking-wide border border-white/20 w-full sm:w-auto text-center">
              <Link href="https://wa.me/+523322576045?text=Hola,%20quiero%20comprar%20un%20kit%20Testi-Go%20y%20pagar%20por%20transferencia." target="_blank" rel="noopener noreferrer">
               Comprar por WhatsApp
              </Link>
